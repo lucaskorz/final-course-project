@@ -1,0 +1,45 @@
+{
+  "name": "live052",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "deploy": "bash ./build-layers.sh && sls deploy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@types/aws-lambda": "^8.10.152",
+    "@types/node": "^24.5.2",
+    "eslint": "^8.57.1",
+    "globals": "^16.4.0",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.44.1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.896.0",
+    "@aws-sdk/client-s3": "^3.896.0",
+    "@aws-sdk/client-sqs": "^3.896.0",
+    "@aws-sdk/lib-dynamodb": "^3.896.0",
+    "@aws-sdk/s3-request-presigner": "^3.896.0",
+    "sharp": "^0.34.4",
+    "zod": "^4.1.11",
+    "@middy/core": "^6.4.5",
+    "@middy/http-json-body-parser": "^6.4.5",
+    "@middy/http-multipart-body-parser": "^6.4.5",
+    "@middy/http-response-serializer": "^6.4.5",
+    "@middy/http-router": "^6.4.5"
+  },
+  "pnpm": {
+    "supportedArchitectures": {
+      "os": [
+        "current",
+        "linux"
+      ],
+      "cpu": [
+        "arm64"
+      ]
+    }
+  }
+}
